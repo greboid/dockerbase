@@ -72,22 +72,22 @@
       },
       {
         "name": "tzdata",
-        "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/tzdata-2026e-r0.apk",
-        "version": "2026e-r0",
+        "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/tzdata-2026f-r0.apk",
+        "version": "2026f-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "bytes=0-722",
-          "checksum": "sha1-+NbW5PCQIsErGKDHaO2hVGEZ2C8="
+          "checksum": "sha1-XpRO0iXKd98vyCVjPO6wyVySZtI="
         },
         "control": {
           "range": "bytes=723-1211",
-          "checksum": "sha1-8OWD+8Wb3rRP8R3xdVKa5IU1NGU="
+          "checksum": "sha1-CLOCf1X5zFaR4n9o0D10G/lCKgs="
         },
         "data": {
-          "range": "bytes=1212-190902",
-          "checksum": "sha256-woVday9z4zVjXgStPpqeH/UxpTexSl6+qj9WnxLkNvg="
+          "range": "bytes=1212-190863",
+          "checksum": "sha256-SsvhSTcOgaV5i5kzd7+Wlz+v/2OC63xpFIGtYbi814s="
         },
-        "checksum": "Q18OWD+8Wb3rRP8R3xdVKa5IU1NGU="
+        "checksum": "Q1CLOCf1X5zFaR4n9o0D10G/lCKgs="
       },
       {
         "name": "ca-certificates-bundle",
@@ -129,22 +129,22 @@
       },
       {
         "name": "tzdata",
-        "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/main/aarch64/tzdata-2026e-r0.apk",
-        "version": "2026e-r0",
+        "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/main/aarch64/tzdata-2026f-r0.apk",
+        "version": "2026f-r0",
         "architecture": "aarch64",
         "signature": {
-          "range": "bytes=0-723",
-          "checksum": "sha1-Y/H+KvvMdDAxBNvRGzUtAjDw7vM="
+          "range": "bytes=0-724",
+          "checksum": "sha1-ge5bhHirqqPrZ8TJKWpbWBe68RM="
         },
         "control": {
-          "range": "bytes=724-1196",
-          "checksum": "sha1-+xAmcPPDk2ereTd7GE3Nq8Q2Wvg="
+          "range": "bytes=725-1197",
+          "checksum": "sha1-SwYtN0kfrpTnpz9CwCQQ/TsFwQw="
         },
         "data": {
-          "range": "bytes=1197-190887",
-          "checksum": "sha256-woVday9z4zVjXgStPpqeH/UxpTexSl6+qj9WnxLkNvg="
+          "range": "bytes=1198-190849",
+          "checksum": "sha256-SsvhSTcOgaV5i5kzd7+Wlz+v/2OC63xpFIGtYbi814s="
         },
-        "checksum": "Q1+xAmcPPDk2ereTd7GE3Nq8Q2Wvg="
+        "checksum": "Q1SwYtN0kfrpTnpz9CwCQQ/TsFwQw="
       }
     ]
   }
