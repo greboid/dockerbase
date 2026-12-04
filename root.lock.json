@@ -2,7 +2,7 @@
   "version": "v1",
   "config": {
     "name": "root.yaml",
-    "checksum": "sha256-kop1hYmsK0kdCosyXgsB1XI4CycTER1CRN2e8yoi0QE="
+    "checksum": "sha256-JgyrajnhS37CQosTQa4glHLe8ugt4WB9kQWhozf2b80="
   },
   "contents": {
     "keyring": [
@@ -21,130 +21,130 @@
     "runtime_repositories": [],
     "repositories": [
       {
-        "name": "dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64",
-        "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/APKINDEX.tar.gz",
+        "name": "dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64",
+        "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/APKINDEX.tar.gz",
         "architecture": "x86_64"
       },
       {
-        "name": "dl-cdn.alpinelinux.org/alpine/v3.24/main/aarch64",
-        "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/main/aarch64/APKINDEX.tar.gz",
+        "name": "dl-cdn.alpinelinux.org/alpine/v3.25/main/aarch64",
+        "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/aarch64/APKINDEX.tar.gz",
         "architecture": "aarch64"
       }
     ],
     "packages": [
       {
         "name": "ca-certificates-bundle",
-        "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/ca-certificates-bundle-20261020-r0.apk",
+        "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/ca-certificates-bundle-20261020-r0.apk",
         "version": "20261020-r0",
+        "architecture": "x86_64",
+        "signature": {
+          "range": "bytes=0-725",
+          "checksum": "sha1-Dw8055UWmUt3RczeWedkp9gBg7o="
+        },
+        "control": {
+          "range": "bytes=726-1324",
+          "checksum": "sha1-aBKfNNh3rvkqGkksdsyLXQ1x7vQ="
+        },
+        "data": {
+          "range": "bytes=1325-107121",
+          "checksum": "sha256-rZcP+J4Bivvpgf/uKLpH9Rfmsa/fzwEy1hzxo7izOjg="
+        },
+        "checksum": "Q1aBKfNNh3rvkqGkksdsyLXQ1x7vQ="
+      },
+      {
+        "name": "musl",
+        "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/musl-1.2.6-r7.apk",
+        "version": "1.2.6-r7",
         "architecture": "x86_64",
         "signature": {
           "range": "bytes=0-720",
-          "checksum": "sha1-aNcIwbGohnj5bFdTQJVX84BuCCU="
+          "checksum": "sha1-J5aSLWekhY6gOdmwNF/ZOtGENVg="
         },
         "control": {
-          "range": "bytes=721-1316",
-          "checksum": "sha1-fG5jX4aq+0bLOwFdhQWzpfYRVr0="
+          "range": "bytes=721-1243",
+          "checksum": "sha1-VPLhJlEs16glt3PVwsn8AmZb1OI="
         },
         "data": {
-          "range": "bytes=1317-107115",
-          "checksum": "sha256-i7JSpufbjHD9CnPr4AzdnaQhI4MyP6BULNqCyDAH/Q0="
+          "range": "bytes=1244-415471",
+          "checksum": "sha256-OSPMzpMNjY1lo0SQCyieRduyhS08g7cc+YxjIyIsVwM="
         },
-        "checksum": "Q1fG5jX4aq+0bLOwFdhQWzpfYRVr0="
-      },
-      {
-        "name": "musl",
-        "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/musl-1.2.6-r3.apk",
-        "version": "1.2.6-r3",
-        "architecture": "x86_64",
-        "signature": {
-          "range": "bytes=0-722",
-          "checksum": "sha1-a6lo0rsnNKetzg86ceRk1DQFcUE="
-        },
-        "control": {
-          "range": "bytes=723-1247",
-          "checksum": "sha1-dw6DBNlY3O2Y12mX356Podtcoy8="
-        },
-        "data": {
-          "range": "bytes=1248-415465",
-          "checksum": "sha256-mHzPUJ0HCc20YfCj5s3DdSOnL3KVR3cukV2jGE53w9w="
-        },
-        "checksum": "Q1dw6DBNlY3O2Y12mX356Podtcoy8="
+        "checksum": "Q1VPLhJlEs16glt3PVwsn8AmZb1OI="
       },
       {
         "name": "tzdata",
-        "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/tzdata-2026f-r0.apk",
+        "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/tzdata-2026f-r0.apk",
         "version": "2026f-r0",
         "architecture": "x86_64",
         "signature": {
-          "range": "bytes=0-722",
-          "checksum": "sha1-XpRO0iXKd98vyCVjPO6wyVySZtI="
+          "range": "bytes=0-721",
+          "checksum": "sha1-QlKrB4ZyKKYDnydEZ2T8TK97vl0="
         },
         "control": {
-          "range": "bytes=723-1211",
-          "checksum": "sha1-CLOCf1X5zFaR4n9o0D10G/lCKgs="
+          "range": "bytes=722-1216",
+          "checksum": "sha1-JzZRnBPEGt14rIQs6bAQ1KB6/0g="
         },
         "data": {
-          "range": "bytes=1212-190863",
-          "checksum": "sha256-SsvhSTcOgaV5i5kzd7+Wlz+v/2OC63xpFIGtYbi814s="
+          "range": "bytes=1217-190912",
+          "checksum": "sha256-hNrClR0uvELTPe0r812MzsdojwZkCBWmyciFTKNhcs8="
         },
-        "checksum": "Q1CLOCf1X5zFaR4n9o0D10G/lCKgs="
+        "checksum": "Q1JzZRnBPEGt14rIQs6bAQ1KB6/0g="
       },
       {
         "name": "ca-certificates-bundle",
-        "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/main/aarch64/ca-certificates-bundle-20261020-r0.apk",
+        "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/aarch64/ca-certificates-bundle-20261020-r0.apk",
         "version": "20261020-r0",
         "architecture": "aarch64",
         "signature": {
-          "range": "bytes=0-719",
-          "checksum": "sha1-DHvvIiktfIQ3X9PDGdtucG+4dU0="
+          "range": "bytes=0-720",
+          "checksum": "sha1-TPnZ8zGkNg21CHRHSctppx72eQE="
         },
         "control": {
-          "range": "bytes=720-1299",
-          "checksum": "sha1-1TztRkPmb8I4jKteprSsaIu3KW8="
+          "range": "bytes=721-1304",
+          "checksum": "sha1-p/78xCaxIu0cvRqAoLSRsJP/x7M="
         },
         "data": {
-          "range": "bytes=1300-107098",
-          "checksum": "sha256-i7JSpufbjHD9CnPr4AzdnaQhI4MyP6BULNqCyDAH/Q0="
+          "range": "bytes=1305-107101",
+          "checksum": "sha256-rZcP+J4Bivvpgf/uKLpH9Rfmsa/fzwEy1hzxo7izOjg="
         },
-        "checksum": "Q11TztRkPmb8I4jKteprSsaIu3KW8="
+        "checksum": "Q1p/78xCaxIu0cvRqAoLSRsJP/x7M="
       },
       {
         "name": "musl",
-        "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/main/aarch64/musl-1.2.6-r3.apk",
-        "version": "1.2.6-r3",
+        "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/aarch64/musl-1.2.6-r7.apk",
+        "version": "1.2.6-r7",
         "architecture": "aarch64",
         "signature": {
-          "range": "bytes=0-722",
-          "checksum": "sha1-Sx2OqlxZp7k3+OGLbf/X+oeVKaE="
+          "range": "bytes=0-718",
+          "checksum": "sha1-4a10WMj9ErAJsaN5XJmlJgoE0Kk="
         },
         "control": {
-          "range": "bytes=723-1228",
-          "checksum": "sha1-LxWdAiUjx6a3hymmYymFy3cU++Y="
+          "range": "bytes=719-1224",
+          "checksum": "sha1-EVK6a/LfaIEHoluXydk9i7ETVQs="
         },
         "data": {
-          "range": "bytes=1229-417729",
-          "checksum": "sha256-qSO9f0iypdmqmjxRFYv5Z8NkA9zhBF6OqxSNoJb6SYE="
+          "range": "bytes=1225-417719",
+          "checksum": "sha256-1Qj9hfcco9g01DriWfBA4WhILH2Rui0bA9LV4HWULL0="
         },
-        "checksum": "Q1LxWdAiUjx6a3hymmYymFy3cU++Y="
+        "checksum": "Q1EVK6a/LfaIEHoluXydk9i7ETVQs="
       },
       {
         "name": "tzdata",
-        "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/main/aarch64/tzdata-2026f-r0.apk",
+        "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/aarch64/tzdata-2026f-r0.apk",
         "version": "2026f-r0",
         "architecture": "aarch64",
         "signature": {
-          "range": "bytes=0-724",
-          "checksum": "sha1-ge5bhHirqqPrZ8TJKWpbWBe68RM="
+          "range": "bytes=0-723",
+          "checksum": "sha1-iDH7tabGdNxSzTE6EWsiVwlV37I="
         },
         "control": {
-          "range": "bytes=725-1197",
-          "checksum": "sha1-SwYtN0kfrpTnpz9CwCQQ/TsFwQw="
+          "range": "bytes=724-1201",
+          "checksum": "sha1-HM5l/g6x+DKCf/AfzG4gP7yN6PI="
         },
         "data": {
-          "range": "bytes=1198-190849",
-          "checksum": "sha256-SsvhSTcOgaV5i5kzd7+Wlz+v/2OC63xpFIGtYbi814s="
+          "range": "bytes=1202-190897",
+          "checksum": "sha256-hNrClR0uvELTPe0r812MzsdojwZkCBWmyciFTKNhcs8="
         },
-        "checksum": "Q1SwYtN0kfrpTnpz9CwCQQ/TsFwQw="
+        "checksum": "Q1HM5l/g6x+DKCf/AfzG4gP7yN6PI="
       }
     ]
   }
