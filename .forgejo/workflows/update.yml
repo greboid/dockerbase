@@ -18,7 +18,7 @@ jobs:
       - name: Install apko
         run: |
           wget -q -O /etc/apk/keys/packages-mouse-lake.rsa.pub https://git.mouse-lake.ts.net/api/packages/packages/alpine/key
-          echo "https://git.mouse-lake.ts.net/api/packages/packages/alpine/v3.24/main" >> /etc/apk/repositories
+          echo "https://git.mouse-lake.ts.net/api/packages/packages/alpine/v3.25/main" >> /etc/apk/repositories
           apk update
           apk add apko
       - name: Login to GHCR
@@ -90,12 +90,7 @@ jobs:
           apko publish --lockfile base.lock.json base.yaml git.mouse-lake.ts.net/greboid/dockerbase/nonroot:$IMAGE_TAG
       - name: Push changes
         if: steps.auto-commit-action.outputs.changes_detected == 'true'
-        run: |
-          for i in 1 2 3 4 5; do
-            if git push "https://oauth2:${{ secrets.FJ_TOKEN }}@git.mouse-lake.ts.net/greboid/dockerbase.git" HEAD:master; then
-              exit 0
-            fi
-            sleep 5
-          done
-          echo "git push failed after 5 attempts" >&2
-          exit 1
+        uses: actions/toolkit/git-try-push@master
+        with:
+          branch: master
+          audience: u:1:52a7a0e8-e969-4e32-8f88-85e495b5cee5
