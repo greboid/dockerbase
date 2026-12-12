@@ -15,18 +15,13 @@ jobs:
       - uses: actions/toolkit/docker-login@master
         with:
           audience: u:1:52a7a0e8-e969-4e32-8f88-85e495b5cee5
+          ghcr: ${{ secrets.GHCR_TOKEN }}
       - name: Install apko
         run: |
           wget -q -O /etc/apk/keys/packages-mouse-lake.rsa.pub https://git.mouse-lake.ts.net/api/packages/packages/alpine/key
           echo "https://git.mouse-lake.ts.net/api/packages/packages/alpine/v3.25/main" >> /etc/apk/repositories
           apk update
           apk add apko
-      - name: Login to GHCR
-        uses: actions/toolkit/docker-login@master
-        with:
-          registry: ghcr.io
-          username: greboid
-          password: ${{ secrets.MIRROR_TOKEN }}
       - name: Set date in var
         run: |
           echo "VERSTRING=$(date -u +%Y%m%d)" >> $GITHUB_ENV
