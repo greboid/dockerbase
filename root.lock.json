@@ -53,22 +53,22 @@
       },
       {
         "name": "musl",
-        "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/musl-1.2.6-r7.apk",
-        "version": "1.2.6-r7",
+        "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/musl-1.2.6-r9.apk",
+        "version": "1.2.6-r9",
         "architecture": "x86_64",
         "signature": {
-          "range": "bytes=0-720",
-          "checksum": "sha1-J5aSLWekhY6gOdmwNF/ZOtGENVg="
+          "range": "bytes=0-723",
+          "checksum": "sha1-Xnw2aqEZpEmYouEOT3zTE64oa5w="
         },
         "control": {
-          "range": "bytes=721-1243",
-          "checksum": "sha1-VPLhJlEs16glt3PVwsn8AmZb1OI="
+          "range": "bytes=724-1247",
+          "checksum": "sha1-vbbMKj1K7vo4MVpjBKiUDwU4SD4="
         },
         "data": {
-          "range": "bytes=1244-415471",
-          "checksum": "sha256-OSPMzpMNjY1lo0SQCyieRduyhS08g7cc+YxjIyIsVwM="
+          "range": "bytes=1248-415513",
+          "checksum": "sha256-YTBnDyDH0nZRVQSbSfgMOVDPacJIz8dpZqJnGXyOIEk="
         },
-        "checksum": "Q1VPLhJlEs16glt3PVwsn8AmZb1OI="
+        "checksum": "Q1vbbMKj1K7vo4MVpjBKiUDwU4SD4="
       },
       {
         "name": "tzdata",
@@ -110,22 +110,22 @@
       },
       {
         "name": "musl",
-        "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/aarch64/musl-1.2.6-r7.apk",
-        "version": "1.2.6-r7",
+        "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/aarch64/musl-1.2.6-r9.apk",
+        "version": "1.2.6-r9",
         "architecture": "aarch64",
         "signature": {
-          "range": "bytes=0-718",
-          "checksum": "sha1-4a10WMj9ErAJsaN5XJmlJgoE0Kk="
+          "range": "bytes=0-723",
+          "checksum": "sha1-WQlItYnInr7UOejEo5VaJwuUOXE="
         },
         "control": {
-          "range": "bytes=719-1224",
-          "checksum": "sha1-EVK6a/LfaIEHoluXydk9i7ETVQs="
+          "range": "bytes=724-1229",
+          "checksum": "sha1-cO/PL7a72AWAxTyIdb0vXbcVghE="
         },
         "data": {
-          "range": "bytes=1225-417719",
-          "checksum": "sha256-1Qj9hfcco9g01DriWfBA4WhILH2Rui0bA9LV4HWULL0="
+          "range": "bytes=1230-417824",
+          "checksum": "sha256-YKIn/HcH8aZqA11J/PeQN6q3GwzvJWOxbaDzFkVKcVE="
         },
-        "checksum": "Q1EVK6a/LfaIEHoluXydk9i7ETVQs="
+        "checksum": "Q1cO/PL7a72AWAxTyIdb0vXbcVghE="
       },
       {
         "name": "tzdata",
